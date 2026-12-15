@@ -1,4 +1,4 @@
 # firstProject
 This is my first Git Repository.
 <br>
-Author-Shuvam Kumar
+Author-Shuvam Kumar (BIT Mesra)
